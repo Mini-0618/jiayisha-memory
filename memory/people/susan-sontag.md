@@ -3,7 +3,7 @@ display_name: "Susan Sontag"
 first_name: "Susan"
 last_name: "Sontag"
 summary: "文本能力训练的阅读来源之一；2026-11-26 自学第六十三轮全文读其《Notes on 'Camp'》，与朱自清、王尔德合炼口播稿品味规则雅1–雅8。"
-rank: 175
+rank: 179
 updated: "2026-11-26"
 ---
 

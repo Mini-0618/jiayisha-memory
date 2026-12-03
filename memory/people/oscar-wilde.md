@@ -3,7 +3,7 @@ display_name: "Oscar Wilde"
 first_name: "Oscar"
 last_name: "Wilde"
 summary: "文本能力训练的阅读来源之一；2026-11-26 自学第六十三轮全文读其《道林·格雷的画像》序言，与朱自清、桑塔格合炼口播稿品味规则雅1–雅8。"
-rank: 176
+rank: 180
 updated: "2026-11-26"
 ---
 

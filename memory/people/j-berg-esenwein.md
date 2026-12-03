@@ -3,7 +3,7 @@ display_name: "J. Berg Esenwein"
 first_name: "J. Berg"
 last_name: "Esenwein"
 summary: "文本能力训练的阅读来源之一；2026-11-26 自学第六十二轮全文通读其与 Dale Carnegie 合著《The Art of Public Speaking》第六章 Pause and Power，合炼语气词与停顿规则语1–语8。"
-rank: 172
+rank: 175
 updated: "2026-11-26"
 ---
 

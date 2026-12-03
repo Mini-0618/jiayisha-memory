@@ -3,7 +3,7 @@ display_name: "Konstantin Stanislavski"
 first_name: "Konstantin"
 last_name: "Stanislavski"
 summary: "文本能力训练的阅读来源之一；2026-11-26 自学第六十二轮全文通读其《Building a Character》第八章 Intonations and Pauses，合炼语气词与停顿规则语1–语8。"
-rank: 173
+rank: 176
 updated: "2026-11-26"
 ---
 

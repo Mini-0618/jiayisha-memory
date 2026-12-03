@@ -3,7 +3,7 @@ display_name: "George Orwell"
 first_name: "George"
 last_name: "Orwell"
 summary: "文本能力训练的阅读来源之一；Orwell Foundation 为知识库固定来源站；2026-11-26 第六十一轮再读《Politics and the English Language》与《Why I Write》，合炼立场审稿规则立1–立8，合并清单升至 487 项。"
-rank: 33
+rank: 37
 updated: "2026-11-26"
 ---
 

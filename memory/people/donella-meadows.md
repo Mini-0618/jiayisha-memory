@@ -3,7 +3,7 @@ display_name: "Donella Meadows"
 first_name: "Donella"
 last_name: "Meadows"
 summary: "文本能力训练的阅读来源之一；2026-11-25 自学第 60 轮全文读其《Leverage Points: Places to Intervene in a System》（1999），合炼机制解释规则机1–机8，合并清单升至 479 项。"
-rank: 167
+rank: 170
 updated: "2026-11-25"
 ---
 

@@ -3,7 +3,7 @@ display_name: "Lee LeFever"
 first_name: "Lee"
 last_name: "LeFever"
 summary: "文本能力训练的阅读来源之一；2026-11-25 自学第 60 轮全文读其《Supporting Your Message with Trees, Branches, and Leaves》，其森林→树干→分支→叶子顺序进了机制解释规则机7，合并清单升至 479 项。"
-rank: 168
+rank: 171
 updated: "2026-11-25"
 ---
 

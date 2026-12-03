@@ -4,11 +4,15 @@ Every page under `~/memory/people/`, closest to the user first. Rendered by the 
 
 - **二哥** — `~/memory/people/er-ge.md` — 用户的二哥，从事 K12 教育（戴氏光华）；2026-11-09 用户帮他做《戴氏光华 英语单词荟》记忆短视频，四版风格片已交付，2026-11-12 风格版待选关闭、二哥自己会做，与加伊莎账号无关。
 - **GPT** — `~/memory/people/gpt.md` — 全平台运营搭档：GPT 出方案与代码、Muse 执行验收；太学蒸馏 VID001–VID032 已于 2026-11-25 全部蒸完入表，本地存好攒批未推；2026-11-25 用户重建 AI 原生视频制作体系，ChatGPT 任战略与验收、M-001 指挥与验收亦为 ChatGPT；两篇抖音算法稿待核官方原文，素材库 V1.3 方案待用户批准。
-- **巫师财经** — `~/memory/people/wushi-caijing.md` — 用户 2026-11-08 定下的加伊莎正式视觉对标，声线亦为旁白质感参照（不克隆本人声音）；2026-11-21 其 9 条蒸馏已上传 GitHub 备份仓（提交 48b05c7），2 条归属存疑待用户定夺；2026-11-22 用户判样片《美国人为什么开始反对AI了》最新版会好很多、但未达巫师标准，已令换高清素材＋定制动效顶一版探上限。
+- **巫师财经** — `~/memory/people/wushi-caijing.md` — 用户 2026-11-08 定下的加伊莎正式视觉对标，声线亦为旁白质感参照；2026-11-21 其 9 条蒸馏已上传 GitHub 备份仓，2 条归属存疑待用户定夺；2026-11-22 用户判样片最新版会好很多、但未达巫师标准，已令换高清素材＋定制动效顶一版探上限。
 - **Roland** — `~/memory/people/roland.md` — X 上的自媒体创作者；用户 2026-11-06 分享并采纳了他的增长指南，其“锚点”框架决定了加伊莎的账号定位。
 - **太学TAIXUE** — `~/memory/people/tai-xue-taixue.md` — 抖音账号（抖音号 jingjijieshi，104.2 万粉），学者访谈路线；蒸馏已完成 VID001–VID032（2026-11-25，本地存好攒批未推），喻丰《玩耍的意义》已成《独处》续集 v1（2026-11-25 交付待审）；用户令剩余条目全部蒸完，演讲稿正入知识库作写稿证据。
-- **乐松 程 (程乐松)** — `~/memory/people/cheng-lesong.md` — 北大教授；其关于 AI 时代独处能力的演讲剪辑是用户加伊莎账号 2026-10-19 发布的爆款（约 157 万播放），占全账号获赞约九成。
-- **丰 喻 (喻丰)** — `~/memory/people/yu-feng.md` — 太学讲者，《玩耍的意义》作者；其“无聊是和自己相遇的机会”一讲是用户 2026-11-25《独处》续集的证据来源，续集成片 v1 已交付待审。
+- **乐松 程 (程乐松)** — `~/memory/people/cheng-lesong.md` — 北大教授；其 AI 时代独处能力演讲片段是用户 2026-10-19 直接搬运发布的爆款（约 157 万播放），占全账号获赞约九成；用户 2026-11-26 澄清自己没剪过，只挑中了片子并写对了标题。
+- **丰 喻 (喻丰)** — `~/memory/people/yu-feng.md` — 太学讲者，《玩耍的意义》作者；其演讲是《独处》续集 v1 的证据来源（2026-11-25 交付待审），2026-11-26 用户又发来改编自其 2026-04-02 演讲的重写口播《人存在的意义是什么》（约 13000 字），测试段配音已完成、待定风格后做全片。
+- **纪霖 许 (许纪霖)** — `~/memory/people/xu-ji-lin.md` — 学者；其演讲改编的重写口播《AI时代，人类的护城河是什么》（约 4000 字）是用户 2026-11-26 决定 8 个风格全试的测试稿，同一开头段、同一配音逐个风格渲染对比，发布须标明来源。
+- **擎 刘 (刘擎)** — `~/memory/people/liu-qing.md` — 太学讲者；其演讲改编的重写口播《技术文明与人性的黄昏》是用户 2026-11-26 发来的两篇待做稿之一，太学片《如果AI可以满足人所有欲望，我们是否会更自由？》获赞 3.1 万。
+- **泳 胡 (胡泳)** — `~/memory/people/hu-yong.md` — 北大教授；其 AI 商业模式研究是用户 2026-11-29 七期系列《AI时代，真正赚钱的到底是谁？》第一期的框架来源，“三门生意”的拆法出自他。
+- **仁勋 黄 (黄仁勋)** — `~/memory/people/huang-renxun.md` — 英伟达创始人；2026-11-12 辞任、11 月 23 日复职，用户反复追踪的选题人物；2026-11-29 七期系列第一期《AI公司到底靠什么赚钱？》以英伟达 Q3 财报开篇并用他 2025-10-28 GTC“AI 工厂”演讲作第二章，第一期拟 12 月 5 日 21:00 发。
 - **抖音产品君** — `~/memory/people/douyin-chanpin-jun.md` — 用户 2026-11-08 定下的加伊莎正式视觉对标之一，抖音号 65180295651，约 47 万粉；2026-11-09 按其原版重做的 28 条版《本周 AI 28 条》已交付代码图版，用户反馈不太好，修复方案与用户实录待定。
 - **柱子哥** — `~/memory/people/zhuzi-ge.md` — 抖音 AI 工具教程型对标账号，24.9 万粉；加伊莎教程类视频沿用其录屏加本人克隆音、不露脸的形式。
 - **进化中的阿陈** — `~/memory/people/jinhua-zhong-de-achen.md` — 抖音对标账号，1.6 万粉；2026-11-10 标题拆解：其“AI 考场”实验型标题播放 5.9–27.2 万，远超 AI 日报拼盘标题，但日报标题把传闻当事实写、不可抄；其逐句配图已降为可用手法之一。
@@ -120,8 +124,7 @@ Every page under `~/memory/people/`, closest to the user first. Rendered by the 
 - **Paul Katsafanas** — `~/memory/people/paul-katsafanas.md` — 知识库 2026-11-17 收录其 Aeon 文章《What explains the perpetual need for political enemies?》，衍生 D 库观点「安抚不了怨恨政治，因为敌人就是它的燃料」。
 - **Andrew Brenner (Andrew T Brenner)** — `~/memory/people/andrew-t-brenner.md` — 知识库 2026-11-17 收录其 Aeon 文章《A new answer to why there is something rather than nothing》。
 - **Yousri Marzouki** — `~/memory/people/yousri-marzouki.md` — 知识库 2026-11-17 收录其 Psyche 文章《How to reclaim your attention》，衍生 D 库新问题「注意力是管出来的，还是安放出来的？」。
-- **Maria Popova** — `~/memory/people/maria-popova.md` — 知识库 2026-11-17 收录其 The Marginalian 文章《How to Shed the Surface-Self》；2026-11-23 又收录《人与人之间仅有的三种区别》。
-- **仁勋 黄 (黄仁勋)** — `~/memory/people/huang-renxun.md` — 英伟达创始人；用户 16 号抖音切片讲他辞职，2026-11-18 又把英伟达 Q3 破千亿作续集候选、顺延下周；2026-11-24 复职脚本《你请假 11 天，公司会求你回来吗？》423 字已写好待审，2026-11-26 助手建议因时效褪去直接弃稿、用户未定，同日 12:00 制作档已给《AI 22 分钟破 200 年谜团》。
+- **Maria Popova** — `~/memory/people/maria-popova.md` — 知识库 2026-11-17 收录其 The Marginalian 文章《How to Shed the Surface-Self》；2026-11-23 又收录《人与人之间仅有的三种区别》；2026-11-28 再收录《The Relief of Rock Bottom: George Orwell...》.
 - **Shahram Khosravi** — `~/memory/people/shahram-khosravi.md` — 知识库 2026-11-18 收录其 Aeon 文章《Those forced to cross borders are imagining a radical new world》，讲被禁锢者内部长出的另一种想象。
 - **Lhamsuren Munkh-Erdene** — `~/memory/people/lhamsuren-munkh-erdene.md` — 知识库 2026-11-18 收录其 Aeon 文章《The origins of the state are not agrarian but pastoralist》，讲国家起源于游牧而非农业。
 - **Zahaan Bharmal** — `~/memory/people/zahaan-bharmal.md` — 知识库 2026-11-18 收录其 Aeon 文章《How to use physics to make sense of the messiness of life》，衍生 D 库选题《为什么越努力，越脆弱？——“冗余容量”》。
@@ -162,7 +165,7 @@ Every page under `~/memory/people/`, closest to the user first. Rendered by the 
 - **Klein** — `~/memory/people/klein.md` — 知识库 2026-11-23 收录其《心理学经典实验是怎么误导我们认识自我的》，为当日 A 库入选的 5 篇之一；同日用户问起该文稿子的状态，待确认是否已有动笔的稿子。
 - **Verdejo** — `~/memory/people/verdejo.md` — 知识库 2026-11-23 收录其《你真的能想出别人在想什么吗？》，为当日 A 库入选的 5 篇之一。
 - **Juarez-Garcia** — `~/memory/people/juarez-garcia.md` — 知识库 2026-11-23 收录其《放弃教给你的，比坚持更多的时候》，为当日 A 库入选的 5 篇之一。
-- **French** — `~/memory/people/french.md` — 知识库 2026-11-23 收录其访谈 Dubova 的《科学是一面镜子、一场游戏，还是一场对话？》，为当日 A 库入选的 5 篇之一。
+- **Kristen French** — `~/memory/people/french.md` — 知识库作者；2026-11-23 收录其访谈 Dubova 的《科学是一面镜子、一场游戏，还是一场对话？》，2026-11-28 又收录其三篇文章（AI 暂停焊进芯片、嫉妒是信号、精神病症的言语模式）。
 - **Dubova** — `~/memory/people/dubova.md` — 知识库 2026-11-23 收录其受 French 访谈的《科学是一面镜子、一场游戏，还是一场对话？》，为当日 A 库入选的 5 篇之一。
 - **Strunk** — `~/memory/people/strunk.md` — 《The Elements of Style》作者；2026-11-23 自学第五十一轮读其 1918 年版部分章节，与 Paul Graham、George Orwell 同轮合炼金句写作 8 条规则。
 - **Pachocki** — `~/memory/people/pachocki.md` — OpenAI 首席科学家；2026-11-22 在官方博客提议按困惑度设行业上限，成用户 2026-11-23 当日热点首选视频的题材，脚本 v1（417 字）已写好待审核；2026-11-24 改作黄仁勋复职稿的备选，2026-11-26 仍作备选，未进当日 12:00 制作档。
@@ -175,6 +178,45 @@ Every page under `~/memory/people/`, closest to the user first. Rendered by the 
 - **Dale Carnegie** — `~/memory/people/dale-carnegie.md` — 文本能力训练的阅读来源之一；2026-11-26 自学第六十二轮全文通读其与 J. Berg Esenwein 合著《The Art of Public Speaking》第六章 Pause and Power，合炼语气词与停顿规则语1–语8。
 - **J. Berg Esenwein** — `~/memory/people/j-berg-esenwein.md` — 文本能力训练的阅读来源之一；2026-11-26 自学第六十二轮全文通读其与 Dale Carnegie 合著《The Art of Public Speaking》第六章 Pause and Power，合炼语气词与停顿规则语1–语8。
 - **Konstantin Stanislavski** — `~/memory/people/konstantin-stanislavski.md` — 文本能力训练的阅读来源之一；2026-11-26 自学第六十二轮全文通读其《Building a Character》第八章 Intonations and Pauses，合炼语气词与停顿规则语1–语8。
-- **Mark Humphries** — `~/memory/people/mark-humphries.md` — 历史学家；其用 GPT-6.2 Astra 查清 1808 年匿名旅行素描本作者的案例，是用户 2026-11-26《AI 22 分钟破 200 年谜团》成片 v1 的题材，成片 v1 已复核完好、未发布，待用户审。
+- **骥 冯 (冯骥)** — `~/memory/people/feng-ji.md` — 《黑神话：悟空》制作人；2026-11-27 公众号长文是用户脚本 v1《你的手艺，AI 正拿电费按斤批发》的题材，20 处引文已核零误引；2026-12-02 拟为巴菲特让出 12 月 3 日档、顺延至 12 月 4 日 21:00，脚本与语速裁定仍待用户定。
+- **Mark Humphries** — `~/memory/people/mark-humphries.md` — 历史学家；其用 GPT-6.2 Astra 查清 1808 年匿名旅行素描本作者的案例，是用户 2026-11-26《AI 22 分钟破 200 年谜团》成片 v1 的题材；2026-12-01 21:00 发片档，S2 定版句、镜 02 换自制卡与标题改字三处待用户点，截至 2026-12-03 发没发仍待确认。
 - **Susan Sontag** — `~/memory/people/susan-sontag.md` — 文本能力训练的阅读来源之一；2026-11-26 自学第六十三轮全文读其《Notes on 'Camp'》，与朱自清、王尔德合炼口播稿品味规则雅1–雅8。
 - **Oscar Wilde** — `~/memory/people/oscar-wilde.md` — 文本能力训练的阅读来源之一；2026-11-26 自学第六十三轮全文读其《道林·格雷的画像》序言，与朱自清、桑塔格合炼口播稿品味规则雅1–雅8。
+- **Steve Buttry** — `~/memory/people/steve-buttry.md` — 《Verification Handbook》第 2 章《Verification Fundamentals》作者；2026-11-18 与 2026-11-27 两轮自学全文精读其核查规则，合炼进证据核查规则与口播稿事实错误类型学。
+- **Colaço** — `~/memory/people/colaco.md` — 知识库 2026-11-28 收录其与 Haueis 合著的《All our models...missing something》，讲大脑是 20 瓦要吃饭的器官、模型需过代谢关。
+- **Haueis** — `~/memory/people/haueis.md` — 知识库 2026-11-28 收录其与 Colaço 合著的《All our models...missing something》，讲大脑是 20 瓦要吃饭的器官、模型需过代谢关。
+- **James Geary** — `~/memory/people/james-geary.md` — 文本能力训练的阅读来源之一；2026-11-28 自学第 74 轮全文读其 TEDGlobal 2009 演讲《Metaphorically speaking》，合炼比喻写作规则比1–比8。
+- **Sandy Peckinpah** — `~/memory/people/sandy-peckinpah.md` — 文本能力训练的阅读来源之一；2026-11-28 自学第 73 轮全文读其《Read Out Loud—The Editing Tool to Help Your Writing Flow》（The Good Men Project，2019-11-04），合炼朗读审稿规则朗1–朗8。
+- **世 卜 (卜世)** — `~/memory/people/bu-shi.md` — 文本能力训练的阅读来源之一；2026-11-28 自学第 74 轮全文读其《漫谈：比喻的准头》，与 Orwell、James Geary 同轮合炼比喻写作规则比1–比8。
+- **Robert Yeoman** — `~/memory/people/robert-yeoman.md` — 韦斯·安德森的摄影指导；用户 2026-11-29 自学第 75 轮全文读 StudioBinder 拆解其风格打法的文章，提炼风格一致性规则。
+- **Edgar Wright** — `~/memory/people/edgar-wright.md` — 喜剧电影导演；用户 2026-11-29 自学第 75 轮读 OpenCulture 转述其喜剧电影 8 条经验的文章，提炼风格一致性规则。
+- **Warren Buffett (巴菲特)** — `~/memory/people/warren-buffett.md` — 伯克希尔·哈撒韦掌舵人，2026-12-01 去世、享年 96 岁；用户 2026-12-02 写成脚本 v1《巴菲特走了，96岁：你追了一辈子快钱，他靠时间赢了一辈子》，拟占 12 月 3 日 21:00 档（公告后约 38–40 小时、在 48 小时窗口内），脚本与语速裁定待用户定。
+- **Dario Amodei** — `~/memory/people/dario-amodei.md` — Anthropic 的 Amodei；2026-11-30 宣布下一代前沿模型预训练至少推迟六周并提议立法限速，成用户 2026-12-01 Loui 每日初稿与热点采集的优先题材。
+- **Yamonte Cooper** — `~/memory/people/yamonte-cooper.md` — 知识库 2026-11-30 收录其 Psyche 文章《Black men suffer racial trauma yet are seen as the threat》，本轮最强的论证素材，提炼出 B 库技巧「误读结构」。
+- **Katarina Zimmer** — `~/memory/people/katarina-zimmer.md` — 知识库 2026-11-30 收录其 Nautilus 文章《Will AI Permanently Change Our Idea of Beauty?》，AI 生成的「丑脸」赢了选美，盲评 7.8 对 6.9。
+- **Celine Nguyen** — `~/memory/people/celine-nguyen.md` — 知识库 2026-11-30 收录其 Psyche 文章《Want to be a lifelong learner? Don't go it alone》，自学失败不是懒，是一个人学；该文衍生 D 库选题可直接立项。
+- **David Bather Woods** — `~/memory/people/david-bather-woods.md` — 知识库 2026-12-01 收录其 Aeon 文章《Reading Schopenhauer's 'The World as Will and Representation'》，本轮最强的论证与结构素材。
+- **Oliver Sweet** — `~/memory/people/oliver-sweet.md` — 知识库 2026-12-01 收录其 Psyche 文章《The cultural rules that define us take shape in our homes》，「家是文化基础设施」。
+- **Jordan Lee Borgman** — `~/memory/people/jordan-lee-borgman.md` — 知识库 2026-12-01 收录其 Aeon 文章《Do you have a selkie or a seal in the family?》，「偷走外套」式核心隐喻进 B 库。
+- **Arbesman** — `~/memory/people/arbesman.md` — 知识库 2026-12-02 收录其 Aeon 文章《Programming existed before code. It will survive AI too》，「写代码只是一个季节」，本轮最强的 AI 与工作素材。
+- **Ophir** — `~/memory/people/ophir.md` — 知识库 2026-12-02 收录其 Psyche 文章《Schizophrenia was never just a brain disease》，百年钟摆史，本轮最强的论证与结构素材。
+- **Baker** — `~/memory/people/baker.md` — 知识库 2026-12-02 收录其 Psyche 文章《What exile was like for the first people called 'refugees'》，双主角对照，本轮最强的历史非虚构素材。
+- **Manderscheid** — `~/memory/people/manderscheid.md` — 知识库 2026-12-02 收录其 Nautilus 文章《From Solving to "Digesting"》，AI 时代数学家从「解题」转向「消化」。
+- **Nancy Kress** — `~/memory/people/nancy-kress.md` — 文本能力训练的阅读来源之一；2026-11-30 自学第 78 轮全文读其《3 Tips for Writing Successful Flashbacks》，合炼倒叙与插叙规则倒1–倒8。
+- **Judy Lindquist** — `~/memory/people/judy-lindquist.md` — 文本能力训练的阅读来源之一；2026-11-30 自学第 79 轮全文读其《Conflicting Critiques, Now What?》，合炼审稿分歧仲裁规则裁1–裁8。
+- **Simon Willison** — `~/memory/people/simon-willison.md` — 文本能力训练的阅读来源之一；2026-11-30 自学第 81 轮全文读其《Things we learned about LLMs in 2024》，合炼模型版本与能力口径规则口1–口8。
+- **Drew Yanno** — `~/memory/people/drew-yanno.md` — 文本能力训练的阅读来源之一；2026-12-01 自学第 82 轮全文读其《COLUMN D: Setup and Payoff》，合炼伏笔与回收规则伏1–伏8。
+- **Kyle DeGuzman** — `~/memory/people/kyle-deguzman.md` — 文本能力训练的阅读来源之一；2026-12-01 自学第 82 轮全文读其《What is Foreshadowing in Writing》，合炼伏笔与回收规则伏1–伏8。
+- **Michel Chion** — `~/memory/people/michel-chion.md` — 文本能力训练的阅读来源之一；2026-12-01 自学第 83 轮读其《Audio-Vision》导论与相关章节，合炼声画关系规则声1–声8。
+- **晓燕 彭 (彭晓燕)** — `~/memory/people/peng-xiao-yan.md` — 文本能力训练的阅读来源之一；2026-12-01 自学第 83 轮读其《电视配音实训教程》节选，合炼声画关系规则声1–声8。
+- **治纲 洪 (洪治纲)** — `~/memory/people/hong-zhi-gang.md` — 文本能力训练的阅读来源之一；2026-12-01 自学第 85 轮全文读其《论非虚构写作中的"他者"及其功能》，合炼叙事伦理规则伦1–伦8。
+- **静 柴 (柴静)** — `~/memory/people/chai-jing.md` — 文本能力训练的阅读来源之一；2026-12-01 自学第 85 轮全文读其〈硬新闻下的柔情〉，合炼叙事伦理规则伦1–伦8。
+- **海明威** — `~/memory/people/hai-ming-wei.md` — 文本能力训练的阅读来源之一；2026-12-02 自学第 86 轮读其冰山理论，合炼留白规则留1–留8。
+- **Kyle Berlin** — `~/memory/people/kyle-berlin.md` — The Atlantic 作者；其 2026-11-11 文章《The Worst Thing About AI Writing》是用户 2026-12-03 知识库 A 库收录，判断 AI 写作真正的危害是扁平化淹没真话。
+- **Charlie Warzel** — `~/memory/people/charlie-warzel.md` — The Atlantic 作者；其 2026-11-19 文章《Silicon Valley Is Suffering From Model Collapse》是用户 2026-12-03 知识库 A 库收录，借“模型崩塌”解释硅谷领袖言行失调。
+- **Joshua Bennett** — `~/memory/people/joshua-bennett.md` — The Atlantic 作者；其 2026-11-02 文章《The Time Is Right for a 'Great Books' Revival》是用户 2026-12-03 知识库 A 库收录，主张 AI 时代最需要要求慢注意力的老书。
+- **Jonah Berger** — `~/memory/people/jonah-berger.md` — 《Contagious》作者；用户 2026-12-03 自学第 88 轮读了 Wharton 谈其书的文章，以转发与收藏的思路提炼出转 1–转 8 规则。
+- **David Zax** — `~/memory/people/david-zax.md` — Smithsonian 作者；其 2014 年文章《How Did Computers Uncover J.K. Rowling's Pseudonym?》是用户 2026-12-03 自学第 89 轮读的三篇主文之一，讲计算机如何半小时断出罗琳笔名。
+- **一敏 吴 (吴一敏)** — `~/memory/people/wu-yi-min.md` — 《文汇报》作者；其 2017-01-04 文章〈双项式题目 意见不并立〉是用户 2026-12-03 自学第 90 轮读的三篇全文之一，合炼对比结构 8 条规则。
+- **UpToGo** — `~/memory/people/uptogo.md` — uptogo.com.tw 作者；其 2025-08-31 文章〈A+B 如何等於 C？深入探索蒙太奇意思與影像的煉金術〉是用户 2026-12-03 自学第 90 轮读的三篇全文之一，合炼对比结构 8 条规则。
+- **Metho** — `~/memory/people/metho.md` — Scholay 作者；其文章〈Simpson's paradox: stratification and pooling in Berkeley's 1973 graduate admissions data〉是用户 2026-12-03 自学第 90 轮读的三篇全文之一，合炼对比结构 8 条规则。

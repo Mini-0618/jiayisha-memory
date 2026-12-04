@@ -124,7 +124,7 @@ Every page under `~/memory/people/`, closest to the user first. Rendered by the 
 - **Paul Katsafanas** — `~/memory/people/paul-katsafanas.md` — 知识库 2026-11-17 收录其 Aeon 文章《What explains the perpetual need for political enemies?》，衍生 D 库观点「安抚不了怨恨政治，因为敌人就是它的燃料」。
 - **Andrew Brenner (Andrew T Brenner)** — `~/memory/people/andrew-t-brenner.md` — 知识库 2026-11-17 收录其 Aeon 文章《A new answer to why there is something rather than nothing》。
 - **Yousri Marzouki** — `~/memory/people/yousri-marzouki.md` — 知识库 2026-11-17 收录其 Psyche 文章《How to reclaim your attention》，衍生 D 库新问题「注意力是管出来的，还是安放出来的？」。
-- **Maria Popova** — `~/memory/people/maria-popova.md` — 知识库 2026-11-17 收录其 The Marginalian 文章《How to Shed the Surface-Self》；2026-11-23 又收录《人与人之间仅有的三种区别》；2026-11-28 再收录《The Relief of Rock Bottom: George Orwell...》.
+- **Maria Popova** — `~/memory/people/maria-popova.md` — 知识库多次收录其 The Marginalian 文章（2026-11-17《How to Shed the Surface-Self》、11-23《人与人之间仅有的三种区别》、11-28《The Relief of Rock Bottom》）；2026-12-03 自学第 91 轮全文读其《The Baloney Detection Kit》，合炼拆流行说法规则。
 - **Shahram Khosravi** — `~/memory/people/shahram-khosravi.md` — 知识库 2026-11-18 收录其 Aeon 文章《Those forced to cross borders are imagining a radical new world》，讲被禁锢者内部长出的另一种想象。
 - **Lhamsuren Munkh-Erdene** — `~/memory/people/lhamsuren-munkh-erdene.md` — 知识库 2026-11-18 收录其 Aeon 文章《The origins of the state are not agrarian but pastoralist》，讲国家起源于游牧而非农业。
 - **Zahaan Bharmal** — `~/memory/people/zahaan-bharmal.md` — 知识库 2026-11-18 收录其 Aeon 文章《How to use physics to make sense of the messiness of life》，衍生 D 库选题《为什么越努力，越脆弱？——“冗余容量”》。
@@ -190,7 +190,7 @@ Every page under `~/memory/people/`, closest to the user first. Rendered by the 
 - **世 卜 (卜世)** — `~/memory/people/bu-shi.md` — 文本能力训练的阅读来源之一；2026-11-28 自学第 74 轮全文读其《漫谈：比喻的准头》，与 Orwell、James Geary 同轮合炼比喻写作规则比1–比8。
 - **Robert Yeoman** — `~/memory/people/robert-yeoman.md` — 韦斯·安德森的摄影指导；用户 2026-11-29 自学第 75 轮全文读 StudioBinder 拆解其风格打法的文章，提炼风格一致性规则。
 - **Edgar Wright** — `~/memory/people/edgar-wright.md` — 喜剧电影导演；用户 2026-11-29 自学第 75 轮读 OpenCulture 转述其喜剧电影 8 条经验的文章，提炼风格一致性规则。
-- **Warren Buffett (巴菲特)** — `~/memory/people/warren-buffett.md` — 伯克希尔·哈撒韦掌舵人，2026-12-01 去世、享年 96 岁；用户 2026-12-02 写成脚本 v1《巴菲特走了，96岁：你追了一辈子快钱，他靠时间赢了一辈子》，拟占 12 月 3 日 21:00 档（公告后约 38–40 小时、在 48 小时窗口内），脚本与语速裁定待用户定。
+- **Warren Buffett (巴菲特)** — `~/memory/people/warren-buffett.md` — 伯克希尔·哈撒韦掌舵人，2026-12-01 去世、享年 96 岁；脚本 v1《巴菲特走了，96岁：你追了一辈子快钱，他靠时间赢了一辈子》拟占 12 月 3 日 21:00 档（48 小时窗口最后一晚），2026-12-03 伯克希尔官网声明已逐句核对无误、脚本不用改，只等用户确认上午做好的成片是不是这一条。
 - **Dario Amodei** — `~/memory/people/dario-amodei.md` — Anthropic 的 Amodei；2026-11-30 宣布下一代前沿模型预训练至少推迟六周并提议立法限速，成用户 2026-12-01 Loui 每日初稿与热点采集的优先题材。
 - **Yamonte Cooper** — `~/memory/people/yamonte-cooper.md` — 知识库 2026-11-30 收录其 Psyche 文章《Black men suffer racial trauma yet are seen as the threat》，本轮最强的论证素材，提炼出 B 库技巧「误读结构」。
 - **Katarina Zimmer** — `~/memory/people/katarina-zimmer.md` — 知识库 2026-11-30 收录其 Nautilus 文章《Will AI Permanently Change Our Idea of Beauty?》，AI 生成的「丑脸」赢了选美，盲评 7.8 对 6.9。
@@ -220,3 +220,5 @@ Every page under `~/memory/people/`, closest to the user first. Rendered by the 
 - **一敏 吴 (吴一敏)** — `~/memory/people/wu-yi-min.md` — 《文汇报》作者；其 2017-01-04 文章〈双项式题目 意见不并立〉是用户 2026-12-03 自学第 90 轮读的三篇全文之一，合炼对比结构 8 条规则。
 - **UpToGo** — `~/memory/people/uptogo.md` — uptogo.com.tw 作者；其 2025-08-31 文章〈A+B 如何等於 C？深入探索蒙太奇意思與影像的煉金術〉是用户 2026-12-03 自学第 90 轮读的三篇全文之一，合炼对比结构 8 条规则。
 - **Metho** — `~/memory/people/metho.md` — Scholay 作者；其文章〈Simpson's paradox: stratification and pooling in Berkeley's 1973 graduate admissions data〉是用户 2026-12-03 自学第 90 轮读的三篇全文之一，合炼对比结构 8 条规则。
+- **John Coffey** — `~/memory/people/john-coffey.md` — 自学第 91 轮阅读来源之一；2026-12-03 全文读其《AI Isn't Making You Lazy or Stupid. You're Using It Wrong.》，与 Maria Popova、Hybrid Horizons 两篇同轮合炼拆流行说法 8 条规则。
+- **Hybrid Horizons** — `~/memory/people/hybrid-horizons.md` — Substack 作者；其 2026-07-03 文章〈The People Warning About AI Brain Rot Can Afford to Think Slowly〉是用户 2026-12-03 自学第 91 轮读的三篇全文之一，合炼拆流行说法 8 条规则。
